@@ -1,6 +1,6 @@
 ### Setup:
-Make a copy of `config-example.json` named `config.json` and fill in the needed fields. You'll also need the latest `node.js`, and `rethinkdbdash` packages installed; however, the current version of the bot uses `discord.js` **version 12**. Any helpful external documentation is listed below:
-- Discord.js v12: https://discord.js.org/#/docs/main/v12/general/welcome
+Make a copy of `config-example.json` named `config.json` and fill in the needed fields. You'll also need the latest `node.js`, and `rethinkdbdash` packages installed; however, the current version of the bot uses `discord.js` **version 13**. Any helpful external documentation is listed below:
+- Discord.js v13: https://discord.js.org/#/docs/main/v13/general/welcome
 - Node.js: https://nodejs.org/en/
 - RethinkDB: https://rethinkdb.com/
 
